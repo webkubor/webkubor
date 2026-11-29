@@ -22,7 +22,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(root, 'data', 'recent.json');
 const data = JSON.parse(readFileSync(join(root, 'data', 'projects.json'), 'utf8'));
 const OWNER = 'webkubor';
-// 项目可能已经迁到组织名下（supercli-site / cortexos-dev），主页要显示它们的真实 star 与推送时间，
+// 项目可能已经迁到组织名下，主页要显示它们的真实 star 与推送时间，
 // 所以采集范围是「本人 + 主页引用到的组织仓库」，key 统一写成 owner/repo 全名。
 const OWNERS = data.owners || [OWNER];
 const PROFILE_OWNER = data.profileOwner || OWNER;
