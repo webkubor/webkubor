@@ -206,7 +206,6 @@
       { "repo": "wallpaper-generator", "zh": "浏览器壁纸编辑器：多设备预设、水印与导出 PNG。", "en": "A browser wallpaper editor: device presets, watermarks and PNG export." },
       { "repo": "xiaobai-kanban", "owner": "supercli-site", "zh": "中文 AI 编程助手入门教程：认识 Agent、表达需求、安装 CLI 与学习 Git 工作流。", "en": "Chinese beginner guide to coding agents, CLI setup, and Git workflows." },
       { "repo": "lite-browser", "zh": "AI Agent 浏览器自动化 CLI：CDP 操控、会话复用与人工接管。", "en": "Browser automation CLI for AI agents with CDP, reusable sessions and human handoffs." },
-      { "repo": "device-passport", "zh": "确定性的浏览器 / 设备画像，用于自动化与测试。", "en": "Deterministic, self-consistent browser/device personas for automation and testing." },
       { "repo": "free-imgbed", "zh": "图床素材仓库：个人项目的图片经 GitHub raw 与 jsDelivr 分发。", "en": "Image assets for personal projects, served over GitHub raw and jsDelivr." },
       { "repo": "dsh-museav-assets", "owner": "museav-ai", "stars": 1, "zh": "DSH 素材浏览插件：按工作区查看出图记录与素材直链。", "en": "A DSH plugin that browses generated assets and image libraries by workspace." },
       { "repo": "claude-usage-statusline", "zh": "Claude Code 状态栏：会话花费与额度预警。", "en": "A Claude Code status line: session cost and quota warnings." }

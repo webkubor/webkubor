@@ -43,7 +43,7 @@
 | **[🔐 Kyvault](https://github.com/webkubor/kyvault)** | 为 AI 工作流设计的本地密钥库：加密保存在本机，工具通过别名取用，agent 不接触密钥明文。 | <img src="https://img.shields.io/github/stars/webkubor/kyvault?style=flat&label=%20%E2%98%85&color=8b949e" alt="stars" height="14" /> · [crates.io](https://crates.io/crates/kyvault) |
 
 <details>
-<summary>更多开源项目（28）</summary>
+<summary>更多开源项目（27）</summary>
 
 | 项目 | 说明 |
 | :--- | :--- |
@@ -71,7 +71,6 @@
 | **[wallpaper-generator](https://github.com/webkubor/wallpaper-generator)** | 浏览器壁纸编辑器：多设备预设、水印与导出 PNG。 |
 | **[xiaobai-kanban](https://github.com/supercli-site/xiaobai-kanban)** | 中文 AI 编程助手入门教程：认识 Agent、表达需求、安装 CLI 与学习 Git 工作流。 |
 | **[lite-browser](https://github.com/webkubor/lite-browser)** | AI Agent 浏览器自动化 CLI：CDP 操控、会话复用与人工接管。 |
-| **[device-passport](https://github.com/webkubor/device-passport)** | 确定性的浏览器 / 设备画像，用于自动化与测试。 |
 | **[free-imgbed](https://github.com/webkubor/free-imgbed)** | 图床素材仓库：个人项目的图片经 GitHub raw 与 jsDelivr 分发。 |
 | **[dsh-museav-assets](https://github.com/museav-ai/dsh-museav-assets)** | DSH 素材浏览插件：按工作区查看出图记录与素材直链。 |
 | **[claude-usage-statusline](https://github.com/webkubor/claude-usage-statusline)** | Claude Code 状态栏：会话花费与额度预警。 |

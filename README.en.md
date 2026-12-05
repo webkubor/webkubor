@@ -43,7 +43,7 @@
 | **[🔐 Kyvault](https://github.com/webkubor/kyvault)** | A local secret vault built for AI workflows: encrypted on your machine, tools fetch secrets by alias, and the agent never handles the plaintext. | <img src="https://img.shields.io/github/stars/webkubor/kyvault?style=flat&label=%20%E2%98%85&color=8b949e" alt="stars" height="14" /> · [crates.io](https://crates.io/crates/kyvault) |
 
 <details>
-<summary>More open-source projects（28）</summary>
+<summary>More open-source projects（27）</summary>
 
 | Repository | Description |
 | :--- | :--- |
@@ -71,7 +71,6 @@
 | **[wallpaper-generator](https://github.com/webkubor/wallpaper-generator)** | A browser wallpaper editor: device presets, watermarks and PNG export. |
 | **[xiaobai-kanban](https://github.com/supercli-site/xiaobai-kanban)** | Chinese beginner guide to coding agents, CLI setup, and Git workflows. |
 | **[lite-browser](https://github.com/webkubor/lite-browser)** | Browser automation CLI for AI agents with CDP, reusable sessions and human handoffs. |
-| **[device-passport](https://github.com/webkubor/device-passport)** | Deterministic, self-consistent browser/device personas for automation and testing. |
 | **[free-imgbed](https://github.com/webkubor/free-imgbed)** | Image assets for personal projects, served over GitHub raw and jsDelivr. |
 | **[dsh-museav-assets](https://github.com/museav-ai/dsh-museav-assets)** | A DSH plugin that browses generated assets and image libraries by workspace. |
 | **[claude-usage-statusline](https://github.com/webkubor/claude-usage-statusline)** | A Claude Code status line: session cost and quota warnings. |
