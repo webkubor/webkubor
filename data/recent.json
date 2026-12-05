@@ -8,82 +8,82 @@
   "recent": [
     {
       "owner": "webkubor",
-      "name": "webkubor",
-      "stars": 2,
+      "name": "logo-brand-designer",
+      "stars": 67,
       "pushedAt": "2026-12-05",
-      "description": "个人 GitHub 主页：展示 AI agent 工具、设计系统、无障碍工程与创意工具项目。 / GitHub profile showcasing AI agent tooling, testable design systems, accessibility engineering, and creative tools."
-    },
-    {
-      "owner": "webkubor",
-      "name": "product-skills",
-      "stars": 0,
-      "pushedAt": "2026-12-05",
-      "description": "产品逻辑与思维练习 skills：需求判断、产品迭代、产品哲学与思维透镜；与 UI 分开，供 ui-craft 等引用"
-    },
-    {
-      "owner": "supercli-site",
-      "name": "supercli",
-      "stars": 2,
-      "pushedAt": "2026-12-05",
-      "description": "CLI 工具目录与发现站：按用途搜索、厂商筛选和 GitHub Stars 快照排名，社区通过 PR 贡献。 / Community CLI directory with category search, vendor filters, and transparent GitHub star rankings."
-    },
-    {
-      "owner": "webkubor",
-      "name": "deadcode-reaper-skill",
-      "stars": 2,
-      "pushedAt": "2026-12-04",
-      "description": "扫出并清除「自称已废」的墓碑 skill、AI 幽灵碎片与死代码，统计释放的 Token 与磁盘。· An agent skill that reaps tombstoned skills, agent leftovers and dead code, reporting tokens reclaimed."
+      "description": "给 Codex、Claude Code 等 AI 助手的开源 Logo 设计技能。比较轮廓和配色，记录评审意见，交付透明底 SVG 与应用图标。"
     },
     {
       "owner": "webkubor",
       "name": "skillhub",
       "stars": 1,
-      "pushedAt": "2026-12-04",
+      "pushedAt": "2026-12-05",
       "description": "Local-first CLI and web dashboard for Claude Code, Codex and other AI agents: find installed skills, check their health and track recorded usage."
-    },
-    {
-      "owner": "webkubor",
-      "name": "ui-craft",
-      "stars": 2,
-      "pushedAt": "2026-12-04",
-      "description": "帮助 AI coding agent 做出更好看的组件与页面。UI design skills for AI coding agents."
     },
     {
       "owner": "webkubor",
       "name": "dsh-bloom-theme",
       "stars": 344,
-      "pushedAt": "2026-12-04",
+      "pushedAt": "2026-12-05",
       "description": "DSH 主题插件：Bloom 莫兰迪中国风配色，OKLCH 调色、明暗双主题、顶栏一键切换，实测达 WCAG AA。 / A DSH theme plugin: Morandi Chinese-style palettes, OKLCH, light/dark, WCAG AA."
+    },
+    {
+      "owner": "supercli-site",
+      "name": "awesome-coding-plan",
+      "stars": 120,
+      "pushedAt": "2026-12-05",
+      "description": "TokenPlan：AI 编程套餐与 API 价格对比，涵盖云厂商 Coding / Token Plan、缓存与峰谷计费、模型性价比及官方购买入口。 / AI coding plans, API pricing and model value comparisons."
+    },
+    {
+      "owner": "webkubor",
+      "name": "writing-standard-skills",
+      "stars": 75,
+      "pushedAt": "2026-12-05",
+      "description": "不止去 AI 味——教 AI 人情世故。把话说对的四步：搭骨架→定读者→调语气→当读者读一遍。Claude Code / Codex / Cursor 一键接入。"
+    },
+    {
+      "owner": "webkubor",
+      "name": "free-imgbed",
+      "stars": 1,
+      "pushedAt": "2026-12-05",
+      "description": "开箱即用的 GitHub 免费图床：一个仓库就是一台图床 —— jsDelivr 全球分发、CI 把关红线、fork 改名即用。One GitHub repo is all it takes to run your own image CDN."
+    },
+    {
+      "owner": "webkubor",
+      "name": "deadcode-reaper-skill",
+      "stars": 2,
+      "pushedAt": "2026-12-05",
+      "description": "扫出并清除「自称已废」的墓碑 skill、AI 幽灵碎片与死代码，统计释放的 Token 与磁盘。· An agent skill that reaps tombstoned skills, agent leftovers and dead code, reporting tokens reclaimed."
     },
     {
       "owner": "webkubor",
       "name": "social-hub",
       "stars": 0,
-      "pushedAt": "2026-12-04",
+      "pushedAt": "2026-12-05",
       "description": "个人社交内容与 IP 运营工作台（含账号矩阵、内容素材与自动化脚本）"
     }
   ],
   "stars": {
-    "webkubor/webkubor": 2,
-    "webkubor/product-skills": 0,
-    "webkubor/deadcode-reaper-skill": 2,
+    "webkubor/logo-brand-designer": 67,
     "webkubor/skillhub": 1,
-    "webkubor/ui-craft": 2,
     "webkubor/dsh-bloom-theme": 344,
+    "webkubor/writing-standard-skills": 75,
+    "webkubor/free-imgbed": 1,
+    "webkubor/deadcode-reaper-skill": 2,
     "webkubor/social-hub": 0,
+    "webkubor/product-skills": 0,
+    "webkubor/wallpaper-generator": 1,
+    "webkubor/webkubor": 2,
+    "webkubor/ui-craft": 2,
     "webkubor/dsh-llm-hub": 3,
     "webkubor/vite-plugin-refresh-guard": 2,
     "webkubor/ai-sse-kit": 2,
-    "webkubor/free-imgbed": 1,
     "webkubor/vite-plugin-agent-eyes": 61,
     "webkubor/facet": 4,
     "webkubor/ai-orb": 2,
     "webkubor/im-notify-kit": 2,
-    "webkubor/writing-standard-skills": 75,
-    "webkubor/wallpaper-generator": 1,
     "webkubor/chat-mood-gen": 3,
     "webkubor/kyvault": 4,
-    "webkubor/logo-brand-designer": 67,
     "webkubor/fovea": 1,
     "webkubor/lite-browser": 1,
     "webkubor/typora-Bloom-theme": 110,
@@ -96,7 +96,7 @@
     "webkubor/claude-usage-statusline": 0,
     "webkubor/webkubor.github.io": 0,
     "supercli-site/scorecard": 107,
-    "supercli-site/awesome-coding-plan": 116,
+    "supercli-site/awesome-coding-plan": 120,
     "supercli-site/supercli": 2,
     "supercli-site/xiaobai-kanban": 531,
     "museav-ai/muse-tv": 7,
