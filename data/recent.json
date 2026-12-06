@@ -1,45 +1,45 @@
 {
   "totals": {
     "publicRepos": 31,
-    "stars": 698,
+    "stars": 703,
     "commits30d": 15,
     "lastCommit": "2026-12-05"
   },
   "recent": [
     {
-      "owner": "webkubor",
-      "name": "logo-brand-designer",
-      "stars": 67,
-      "pushedAt": "2026-12-05",
-      "description": "给 Codex、Claude Code 等 AI 助手的开源 Logo 设计技能。比较轮廓和配色，记录评审意见，交付透明底 SVG 与应用图标。"
+      "owner": "supercli-site",
+      "name": "awesome-coding-plan",
+      "stars": 126,
+      "pushedAt": "2026-12-06",
+      "description": "TokenPlan：AI 编程套餐与 API 价格对比，涵盖云厂商 Coding / Token Plan、缓存与峰谷计费、模型性价比及官方购买入口。 / AI coding plans, API pricing and model value comparisons."
     },
     {
       "owner": "webkubor",
       "name": "skillhub",
       "stars": 1,
-      "pushedAt": "2026-12-05",
+      "pushedAt": "2026-12-06",
       "description": "Local-first CLI and web dashboard for Claude Code, Codex and other AI agents: find installed skills, check their health and track recorded usage."
     },
     {
       "owner": "webkubor",
-      "name": "dsh-bloom-theme",
-      "stars": 344,
-      "pushedAt": "2026-12-05",
-      "description": "DSH 主题插件：Bloom 莫兰迪中国风配色，OKLCH 调色、明暗双主题、顶栏一键切换，实测达 WCAG AA。 / A DSH theme plugin: Morandi Chinese-style palettes, OKLCH, light/dark, WCAG AA."
-    },
-    {
-      "owner": "supercli-site",
-      "name": "awesome-coding-plan",
-      "stars": 120,
-      "pushedAt": "2026-12-05",
-      "description": "TokenPlan：AI 编程套餐与 API 价格对比，涵盖云厂商 Coding / Token Plan、缓存与峰谷计费、模型性价比及官方购买入口。 / AI coding plans, API pricing and model value comparisons."
+      "name": "kyvault",
+      "stars": 4,
+      "pushedAt": "2026-12-06",
+      "description": "Ky for Mac：本地密码管理、私密闪记与图文分享。Kyvault CLI：通过别名向开发工具注入 API Key 和 Token。Local-first password manager and private notes for Mac, with a secret manager CLI for developers."
     },
     {
       "owner": "webkubor",
-      "name": "writing-standard-skills",
-      "stars": 75,
+      "name": "lite-browser",
+      "stars": 1,
       "pushedAt": "2026-12-05",
-      "description": "不止去 AI 味——教 AI 人情世故。把话说对的四步：搭骨架→定读者→调语气→当读者读一遍。Claude Code / Codex / Cursor 一键接入。"
+      "description": "AI Agent 浏览器自动化 CLI：Chrome CDP 操控、会话复用、多 Agent 隔离与人工接管。Browser automation CLI for AI agents with CDP, reusable sessions and human-in-the-loop handoffs."
+    },
+    {
+      "owner": "webkubor",
+      "name": "dsh-bloom-theme",
+      "stars": 346,
+      "pushedAt": "2026-12-05",
+      "description": "DSH 主题插件：Bloom 莫兰迪中国风配色，OKLCH 调色、明暗双主题、顶栏一键切换，实测达 WCAG AA。 / A DSH theme plugin: Morandi Chinese-style palettes, OKLCH, light/dark, WCAG AA."
     },
     {
       "owner": "webkubor",
@@ -50,42 +50,43 @@
     },
     {
       "owner": "webkubor",
-      "name": "deadcode-reaper-skill",
-      "stars": 2,
+      "name": "webkubor.github.io",
+      "stars": 0,
       "pushedAt": "2026-12-05",
-      "description": "扫出并清除「自称已废」的墓碑 skill、AI 幽灵碎片与死代码，统计释放的 Token 与磁盘。· An agent skill that reaps tombstoned skills, agent leftovers and dead code, reporting tokens reclaimed."
+      "description": "个人 GitHub Pages：旧项目地址跳转"
     },
     {
       "owner": "webkubor",
-      "name": "social-hub",
-      "stars": 0,
+      "name": "wallpaper-generator",
+      "stars": 1,
       "pushedAt": "2026-12-05",
-      "description": "个人社交内容与 IP 运营工作台（含账号矩阵、内容素材与自动化脚本）"
+      "description": "浏览器壁纸编辑器：为多设备制作壁纸，添加文字/图片水印、复用模板并导出 PNG，本地处理图片。 / Browser wallpaper editor with device presets, watermarks, reusable templates, and local PNG export."
     }
   ],
   "stars": {
-    "webkubor/logo-brand-designer": 67,
     "webkubor/skillhub": 1,
-    "webkubor/dsh-bloom-theme": 344,
-    "webkubor/writing-standard-skills": 75,
+    "webkubor/kyvault": 4,
+    "webkubor/lite-browser": 1,
+    "webkubor/dsh-bloom-theme": 346,
     "webkubor/free-imgbed": 1,
+    "webkubor/webkubor.github.io": 0,
+    "webkubor/wallpaper-generator": 1,
+    "webkubor/vite-plugin-agent-eyes": 64,
+    "webkubor/chat-mood-gen": 3,
+    "webkubor/ai-orb": 2,
+    "webkubor/webkubor": 2,
+    "webkubor/logo-brand-designer": 67,
+    "webkubor/writing-standard-skills": 75,
     "webkubor/deadcode-reaper-skill": 2,
     "webkubor/social-hub": 0,
     "webkubor/product-skills": 0,
-    "webkubor/wallpaper-generator": 1,
-    "webkubor/webkubor": 2,
     "webkubor/ui-craft": 2,
     "webkubor/dsh-llm-hub": 3,
     "webkubor/vite-plugin-refresh-guard": 2,
     "webkubor/ai-sse-kit": 2,
-    "webkubor/vite-plugin-agent-eyes": 61,
     "webkubor/facet": 4,
-    "webkubor/ai-orb": 2,
     "webkubor/im-notify-kit": 2,
-    "webkubor/chat-mood-gen": 3,
-    "webkubor/kyvault": 4,
     "webkubor/fovea": 1,
-    "webkubor/lite-browser": 1,
     "webkubor/typora-Bloom-theme": 110,
     "webkubor/path-guard": 1,
     "webkubor/email-cli": 0,
@@ -94,12 +95,11 @@
     "webkubor/mlx-vlm-kit": 1,
     "webkubor/harnessweight": 1,
     "webkubor/claude-usage-statusline": 0,
-    "webkubor/webkubor.github.io": 0,
     "supercli-site/scorecard": 107,
-    "supercli-site/awesome-coding-plan": 120,
+    "supercli-site/awesome-coding-plan": 126,
     "supercli-site/supercli": 2,
-    "supercli-site/xiaobai-kanban": 531,
-    "museav-ai/muse-tv": 7,
+    "supercli-site/xiaobai-kanban": 558,
+    "museav-ai/muse-tv": 8,
     "museav-ai/museav-cli": 3,
     "museav-ai/dsh-museav-assets": 1,
     "xianling-music/voxflow": 10
