@@ -47,6 +47,7 @@
 
 | 项目 | 说明 |
 | :--- | :--- |
+| **[✉️ Wicket](https://github.com/webkubor/wicket)** | 开源 Mac 本地邮箱与 MCP 授权门禁：多账号验证码 + TOTP 一键复制，按账号、发件人与时长弹窗审批 Claude Code、OpenClaw、Alma 等 15 个 Agent 读信与起草回复。 |
 | **[🔄 Vite Refresh Guard](https://github.com/webkubor/vite-plugin-refresh-guard)** | 解决网页部署更新后用户仍停留在旧版本的问题。静默刷新、提示后刷新或阻断等待，一行配置选择策略，核心逻辑兼容 Vue 与 React。 |
 | **[🎨 Logo Brand Designer](https://github.com/webkubor/logo-brand-designer)** | 从理念、design token 到透明底 SVG 与真实截图，交付可复用、可验收的品牌标识。 |
 | **[🪦 deadcode-reaper-skill](https://github.com/webkubor/deadcode-reaper-skill)** | 让死代码与废弃 skill 真正入土为安，晒出减法战绩。 |
@@ -55,7 +56,6 @@
 | **[🎞️ muse·tv](https://github.com/museav-ai/muse-tv)** | macOS 本地短剧与短视频工作台：按项目管理剧集、角色与场景，素材和成片都留在本机。 |
 | **[💬 chat-mood-gen](https://github.com/webkubor/chat-mood-gen)** | 仿微信与小红书的聊天氛围图生成器：对话 / 拉人 / 列表 / 朋友圈 / 小红书五模式。 |
 | **[🎨 museav-cli](https://github.com/museav-ai/museav-cli)** | MUSE AV 图像与视频生成 CLI：支持模板、素材上传及本地图像处理，供人和 Agent 从终端调用。 |
-| **[wicket](https://github.com/webkubor/wicket)** | 免费开源的 Mac 邮箱：跨账号搜索、一键复制验证码，可按范围授权 Claude Code 和 Codex 读信、起草回复。 |
 | **[skillhub](https://github.com/webkubor/skillhub)** | 本地 Agent Skills 管理台：列出 Claude Code、Codex 等工具里装了哪些技能，检查格式问题并统计登记过的使用记录。 |
 | **[llm-wire](https://github.com/webkubor/llm-wire)** | OpenAI Chat、OpenAI Responses 与 Anthropic Messages 三种接口格式互转，丢掉的每个参数都会明确报告。 |
 | **[ai-sse-kit](https://github.com/webkubor/ai-sse-kit)** | 框架无关的 AI 流式对话工具包，带 React / Vue 绑定。 |

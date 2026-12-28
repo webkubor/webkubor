@@ -12,7 +12,7 @@
       "asset": "agent",
       "assetAlt": "一次 401 的修复过程：Agent Eyes 收集脱敏证据，agent 按证据定位到本地 cookie 过期，自修复后用同一请求复验为 200。",
       "assetAltEn": "A 401 being fixed: Agent Eyes collects redacted evidence, the agent traces it to an expired local cookie, self-repairs it and re-verifies the same request returns 200.",
-      "projects": ["vite-plugin-agent-eyes", "kyvault", "vite-plugin-refresh-guard"]
+      "projects": ["vite-plugin-agent-eyes", "kyvault", "wicket", "vite-plugin-refresh-guard"]
     },
     {
       "id": "bloom",
@@ -58,6 +58,16 @@
         { "label": "Rust", "text": true },
         { "label": "MIT", "text": true },
         { "label": "crates.io", "href": "https://crates.io/crates/kyvault" }
+      ]
+    },
+    "wicket": {
+      "emoji": "✉️",
+      "name": "Wicket",
+      "zh": "开源 Mac 本地邮箱与 MCP 授权门禁：多账号验证码 + TOTP 一键复制，按账号、发件人与时长弹窗审批 Claude Code、OpenClaw、Alma 等 15 个 Agent 读信与起草回复。",
+      "en": "Open-source macOS email client with 1-click verification codes, built-in TOTP, and approval-gated MCP access controls for 15 AI agents including Claude Code, Codex, OpenClaw, and Alma.",
+      "badges": [
+        { "label": "MIT", "text": true },
+        { "label": "官网", "href": "https://wicket.webkubor.online/" }
       ]
     },
     "vite-plugin-refresh-guard": {
@@ -175,7 +185,6 @@
     "title": "更多工具",
     "titleEn": "More tools",
     "projects": [
-      { "repo": "wicket", "zh": "免费开源的 Mac 邮箱：跨账号搜索、一键复制验证码，可按范围授权 Claude Code 和 Codex 读信、起草回复。", "en": "A free, open-source Mac email client: search across accounts, copy login codes in one click, and give Claude Code or Codex scoped access to read mail and draft replies." },
       { "repo": "skillhub", "zh": "本地 Agent Skills 管理台：列出 Claude Code、Codex 等工具里装了哪些技能，检查格式问题并统计登记过的使用记录。", "en": "A local CLI and dashboard for agent skills: see what is installed across Claude Code, Codex and other agents, check skill health and track recorded usage." },
       { "repo": "llm-wire", "zh": "OpenAI Chat、OpenAI Responses 与 Anthropic Messages 三种接口格式互转，丢掉的每个参数都会明确报告。", "en": "Converts between OpenAI Chat, OpenAI Responses and Anthropic Messages, and reports every parameter it drops." },
       { "repo": "ai-sse-kit", "zh": "框架无关的 AI 流式对话工具包，带 React / Vue 绑定。", "en": "A framework-agnostic toolkit for streaming AI chat, with React / Vue bindings." },

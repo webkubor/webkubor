@@ -47,6 +47,7 @@
 
 | Repository | Description |
 | :--- | :--- |
+| **[✉️ Wicket](https://github.com/webkubor/wicket)** | Open-source macOS email client with 1-click verification codes, built-in TOTP, and approval-gated MCP access controls for 15 AI agents including Claude Code, Codex, OpenClaw, and Alma. |
 | **[🔄 Vite Refresh Guard](https://github.com/webkubor/vite-plugin-refresh-guard)** | Stops users from staying on a stale build after you deploy. Pick silent reload, prompted reload or a blocking wait in one line of config; the core works with Vue and React. |
 | **[🎨 Logo Brand Designer](https://github.com/webkubor/logo-brand-designer)** | Builds reusable, reviewable brand identities from concept and design tokens through transparent SVGs and real screenshots. |
 | **[🪦 deadcode-reaper-skill](https://github.com/webkubor/deadcode-reaper-skill)** | Retires dead code and stale skills for good, and shows off the subtraction. |
@@ -55,7 +56,6 @@
 | **[🎞️ muse·tv](https://github.com/museav-ai/muse-tv)** | A local macOS workbench for short dramas and short videos: manage episodes, characters and scenes by project, with footage and final cuts kept on your machine. |
 | **[💬 chat-mood-gen](https://github.com/webkubor/chat-mood-gen)** | A generator for WeChat- and Xiaohongshu-style chat mood screenshots: chat, group, feed, moments and post modes. |
 | **[🎨 museav-cli](https://github.com/museav-ai/museav-cli)** | MUSE AV CLI for image and video generation, reusable templates, asset uploads and local image tools. |
-| **[wicket](https://github.com/webkubor/wicket)** | A free, open-source Mac email client: search across accounts, copy login codes in one click, and give Claude Code or Codex scoped access to read mail and draft replies. |
 | **[skillhub](https://github.com/webkubor/skillhub)** | A local CLI and dashboard for agent skills: see what is installed across Claude Code, Codex and other agents, check skill health and track recorded usage. |
 | **[llm-wire](https://github.com/webkubor/llm-wire)** | Converts between OpenAI Chat, OpenAI Responses and Anthropic Messages, and reports every parameter it drops. |
 | **[ai-sse-kit](https://github.com/webkubor/ai-sse-kit)** | A framework-agnostic toolkit for streaming AI chat, with React / Vue bindings. |
