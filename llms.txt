@@ -19,7 +19,7 @@
 - dev-skills —— 给 AI coding agent 的做产品 skill 合集：产品判断、UI 设计与还原、Git 协作与发版（已并入 ui-craft）
 
 **终端与本地优先**
-- voxflow（已归档）—— Apple Silicon 本地 TTS 与语音克隆工作台（音频不出本机）
+- wicket —— 免费开源的 Mac 邮箱（跨账号搜索、一键复制验证码，按范围授权 agent 读信与起草回复）
 - museav-cli —— MUSE AV 图像与视频生成 CLI
 - mlx-vlm-kit —— Apple Silicon 本地视觉语言模型 CLI
 - path-guard —— PATH 诊断 CLI

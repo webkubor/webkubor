@@ -51,11 +51,11 @@
 | **[🎨 Logo Brand Designer](https://github.com/webkubor/logo-brand-designer)** | Builds reusable, reviewable brand identities from concept and design tokens through transparent SVGs and real screenshots. |
 | **[🪦 deadcode-reaper-skill](https://github.com/webkubor/deadcode-reaper-skill)** | Retires dead code and stale skills for good, and shows off the subtraction. |
 | **[🩹 charmoji-sticker-skill](https://github.com/webkubor/charmoji-sticker-skill)** | One front-facing character portrait becomes a complete, submittable WeChat sticker set, fully scripted. |
-| **[🎙️ VoxFlow](https://github.com/xianling-music/voxflow)** | (Archived) A local AI audio workbench for Apple Silicon covering Chinese speech, voice design, podcasts and BGM; private audio stays on your machine. |
 | **[🧭 dsh-llm-hub](https://github.com/webkubor/dsh-llm-hub)** | Adds model gateway probing, catalog discovery and balance info to DSH. |
 | **[🎞️ muse·tv](https://github.com/museav-ai/muse-tv)** | A local macOS workbench for short dramas and short videos: manage episodes, characters and scenes by project, with footage and final cuts kept on your machine. |
 | **[💬 chat-mood-gen](https://github.com/webkubor/chat-mood-gen)** | A generator for WeChat- and Xiaohongshu-style chat mood screenshots: chat, group, feed, moments and post modes. |
 | **[🎨 museav-cli](https://github.com/museav-ai/museav-cli)** | MUSE AV CLI for image and video generation, reusable templates, asset uploads and local image tools. |
+| **[wicket](https://github.com/webkubor/wicket)** | A free, open-source Mac email client: search across accounts, copy login codes in one click, and give Claude Code or Codex scoped access to read mail and draft replies. |
 | **[ai-sse-kit](https://github.com/webkubor/ai-sse-kit)** | A framework-agnostic toolkit for streaming AI chat, with React / Vue bindings. |
 | **[ai-orb](https://github.com/webkubor/ai-orb)** | A zero-dependency SVG orb (with Crystal skin) showing what an AI assistant is doing across six states. |
 | **[harnessweight](https://github.com/webkubor/harnessweight)** | Weigh every agent harness behind your magpie gateway: input tokens, cache hits and tool payload size. |

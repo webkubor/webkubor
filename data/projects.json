@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-11-25",
-  "owners": ["webkubor", "supercli-site", "museav-ai", "xianling-music"],
+  "owners": ["webkubor", "supercli-site", "museav-ai"],
   "profileOwner": "webkubor",
   "groups": [
     {
@@ -29,7 +29,7 @@
   "featured": {
     "title": "还在做",
     "titleEn": "Also in progress",
-    "projects": ["scorecard", "voxflow", "dsh-llm-hub", "reel-kit", "chat-mood-gen", "museav-cli"]
+    "projects": ["scorecard", "dsh-llm-hub", "reel-kit", "chat-mood-gen", "museav-cli"]
   },
   "skills": {
     "title": "Skills：设计与表达的工作规范",
@@ -107,16 +107,6 @@
         { "label": "源码", "href": "https://github.com/supercli-site/scorecard" }
       ]
     },
-    "voxflow": {
-      "emoji": "🎙️",
-      "name": "VoxFlow",
-      "owner": "xianling-music",
-      "zh": "（已归档）Apple Silicon 本地 AI 音频工作台，覆盖中文语音、音色设计、播客与 BGM；私密音频留在本机。",
-      "en": "(Archived) A local AI audio workbench for Apple Silicon covering Chinese speech, voice design, podcasts and BGM; private audio stays on your machine.",
-      "badges": [],
-      "owner": "xianling-music",
-      "repo": "voxflow"
-    },
     "dsh-llm-hub": {
       "emoji": "🧭",
       "name": "dsh-llm-hub",
@@ -185,6 +175,7 @@
     "title": "更多工具",
     "titleEn": "More tools",
     "projects": [
+      { "repo": "wicket", "zh": "免费开源的 Mac 邮箱：跨账号搜索、一键复制验证码，可按范围授权 Claude Code 和 Codex 读信、起草回复。", "en": "A free, open-source Mac email client: search across accounts, copy login codes in one click, and give Claude Code or Codex scoped access to read mail and draft replies." },
       { "repo": "ai-sse-kit", "zh": "框架无关的 AI 流式对话工具包，带 React / Vue 绑定。", "en": "A framework-agnostic toolkit for streaming AI chat, with React / Vue bindings." },
       { "repo": "ai-orb", "zh": "零依赖 SVG AI 助手状态球（含 Crystal 皮肤），表达在想 / 干活 / 等你回话等六态。", "en": "A zero-dependency SVG orb (with Crystal skin) showing what an AI assistant is doing across six states." },
       { "repo": "harnessweight", "zh": "给网关后面的每个 Agent harness 称重：统计输入 token、缓存命中与工具定义体积。", "en": "Weigh every agent harness behind your magpie gateway: input tokens, cache hits and tool payload size." },

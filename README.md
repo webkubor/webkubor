@@ -51,11 +51,11 @@
 | **[🎨 Logo Brand Designer](https://github.com/webkubor/logo-brand-designer)** | 从理念、design token 到透明底 SVG 与真实截图，交付可复用、可验收的品牌标识。 |
 | **[🪦 deadcode-reaper-skill](https://github.com/webkubor/deadcode-reaper-skill)** | 让死代码与废弃 skill 真正入土为安，晒出减法战绩。 |
 | **[🩹 charmoji-sticker-skill](https://github.com/webkubor/charmoji-sticker-skill)** | 一张 IP 正面照 → 整套可提交的微信表情素材，全流程脚本化。 |
-| **[🎙️ VoxFlow](https://github.com/xianling-music/voxflow)** | （已归档）Apple Silicon 本地 AI 音频工作台，覆盖中文语音、音色设计、播客与 BGM；私密音频留在本机。 |
 | **[🧭 dsh-llm-hub](https://github.com/webkubor/dsh-llm-hub)** | 为 DSH 补上模型网关探测、目录发现与余额信息。 |
 | **[🎞️ muse·tv](https://github.com/museav-ai/muse-tv)** | macOS 本地短剧与短视频工作台：按项目管理剧集、角色与场景，素材和成片都留在本机。 |
 | **[💬 chat-mood-gen](https://github.com/webkubor/chat-mood-gen)** | 仿微信与小红书的聊天氛围图生成器：对话 / 拉人 / 列表 / 朋友圈 / 小红书五模式。 |
 | **[🎨 museav-cli](https://github.com/museav-ai/museav-cli)** | MUSE AV 图像与视频生成 CLI：支持模板、素材上传及本地图像处理，供人和 Agent 从终端调用。 |
+| **[wicket](https://github.com/webkubor/wicket)** | 免费开源的 Mac 邮箱：跨账号搜索、一键复制验证码，可按范围授权 Claude Code 和 Codex 读信、起草回复。 |
 | **[ai-sse-kit](https://github.com/webkubor/ai-sse-kit)** | 框架无关的 AI 流式对话工具包，带 React / Vue 绑定。 |
 | **[ai-orb](https://github.com/webkubor/ai-orb)** | 零依赖 SVG AI 助手状态球（含 Crystal 皮肤），表达在想 / 干活 / 等你回话等六态。 |
 | **[harnessweight](https://github.com/webkubor/harnessweight)** | 给网关后面的每个 Agent harness 称重：统计输入 token、缓存命中与工具定义体积。 |
