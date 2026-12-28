@@ -60,7 +60,7 @@
 | **[llm-wire](https://github.com/webkubor/llm-wire)** | OpenAI Chat、OpenAI Responses 与 Anthropic Messages 三种接口格式互转，丢掉的每个参数都会明确报告。 |
 | **[ai-sse-kit](https://github.com/webkubor/ai-sse-kit)** | 框架无关的 AI 流式对话工具包，带 React / Vue 绑定。 |
 | **[ai-orb](https://github.com/webkubor/ai-orb)** | 零依赖 SVG AI 助手状态球（含 Crystal 皮肤），表达在想 / 干活 / 等你回话等六态。 |
-| **[harnessweight](https://github.com/webkubor/harnessweight)** | 给 magpie 网关后面的每个 Agent harness 称重：对比缓存命中率、输入 token 与工具定义体积，看清谁在按原价花 token。 |
+| **[harnessweight](https://github.com/webkubor/harnessweight)** | 给 magpie 网关后面的每个 Agent harness 称重：对比缓存命中率、输入 token 与工具定义体积，看清谁在按原价花 token。本人网关 7 天实测：Claude Code 缓存命中率 94.4%，Claude Desktop 77.2%。 |
 | **[fovea](https://github.com/webkubor/fovea)** | magpie 网关上下文中间件：保留近期窗口、裁薄旧的工具输出，裁剪边界按块移动，让 prompt cache 能持续命中。 |
 | **[awesome-coding-plan](https://github.com/supercli-site/awesome-coding-plan)** | TokenPlan：AI 编程套餐、API 单价与模型性价比对比。 |
 | **[dev-skills](https://github.com/webkubor/dev-skills)** | 给 AI coding agent 的做产品 skill 合集：产品判断与 PRD、UI 设计与还原、Git 协作与发版（已并入 ui-craft 与 product-skills）。 |
