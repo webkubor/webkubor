@@ -28,7 +28,7 @@
   <img src="https://img.shields.io/github/last-commit/webkubor/webkubor?style=flat-square&label=last%20commit&color=4a525d&labelColor=2a2427" alt="最近提交" height="20" />
 </p>
 <p align="center">
-  <sub>Recently updated：<a href="https://github.com/webkubor/wicket">✉️ Wicket</a> <code>12-28</code> · <a href="https://github.com/webkubor/dsh-bloom-theme">🎛️ Bloom for DSH</a> <code>12-28</code></sub>
+  <sub>Recently updated：<a href="https://github.com/webkubor/dsh-bloom-theme">🎛️ Bloom for DSH</a> <code>12-28</code> · <a href="https://github.com/webkubor/writing-standard-skills">✍️ writing-standard-skills</a> <code>12-28</code> · <a href="https://github.com/webkubor/wicket">✉️ Wicket</a> <code>12-28</code></sub>
 </p>
 
 ### Selected work
