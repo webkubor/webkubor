@@ -61,7 +61,7 @@
 | **[ai-sse-kit](https://github.com/webkubor/ai-sse-kit)** | A framework-agnostic toolkit for streaming AI chat, with React / Vue bindings. |
 | **[ai-orb](https://github.com/webkubor/ai-orb)** | A zero-dependency SVG orb (with Crystal skin) showing what an AI assistant is doing across six states. |
 | **[harnessweight](https://github.com/webkubor/harnessweight)** | Weigh every agent harness behind your magpie gateway: compare cache hit rate, input tokens and tool payload size, and see which ones pay full price. Measured over 7 days on my own gateway: 94.4% cache hits for Claude Code, 77.2% for Claude Desktop. |
-| **[fovea](https://github.com/webkubor/fovea)** | Magpie gateway middleware that keeps the recent window intact and thins old tool output, moving its cut in blocks so the prompt cache keeps hitting. In a simulated 115-turn Claude Code session: requests 55% smaller, modelled input cost 26% lower with caching counted. |
+| **[fovea](https://github.com/webkubor/fovea)** | Magpie gateway middleware that keeps the recent window intact and thins old tool output, moving its cut in blocks so the prompt cache keeps hitting. Measured with 0.2.7 on live requests (MiniMax-M3.1-Flash, 12 turns): 53% fewer input tokens, 37% lower cost. |
 | **[awesome-coding-plan](https://github.com/supercli-site/awesome-coding-plan)** | TokenPlan: AI coding plans, API pricing and model value comparisons. |
 | **[dev-skills](https://github.com/webkubor/dev-skills)** | A skill collection for AI coding agents: product decisions and PRDs, UI design and restoration, Git collaboration and releases (now includes ui-craft and product-skills). |
 | **[mlx-vlm-kit](https://github.com/webkubor/mlx-vlm-kit)** | Local, offline image understanding on Apple Silicon. |
