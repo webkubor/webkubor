@@ -7,7 +7,6 @@
 **主题与设计语言（Bloom 莫兰迪系列）**
 - typora-Bloom-theme —— Typora 主题集（24 套明暗，OKLCH），收录 Typora 官方画廊
 - dsh-bloom-theme —— DeepSeek Harness 的玻璃 + 莫兰迪主题
-- ui-craft —— 让 Agent 写出更好看的组件与页面：设计方向、tokens、真实页面截图评审与修改
 
 **AI agent 工具链**
 - scorecard —— 开源项目九维质检（仓库 / npm / 网页），出整改清单
@@ -22,7 +21,7 @@
 - voxflow —— Apple Silicon 本地 TTS 与语音克隆工作台（音频不出本机）
 - museav-cli —— MUSE AV 图像与视频生成 CLI
 - mlx-vlm-kit —— Apple Silicon 本地视觉语言模型 CLI
-- path-guard / facet —— PATH 诊断 / Markdown 排版 CLI
+- path-guard —— PATH 诊断 CLI
 - supercli / awesome-coding-plan —— CLI 工具发现站 / TokenPlan 编程套餐与 API 比价（supercli-site 组织）
 
 **创作与表达**

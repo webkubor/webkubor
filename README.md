@@ -43,12 +43,11 @@
 | **[🔐 Kyvault](https://github.com/webkubor/kyvault)** | 为 AI 工作流设计的本地密钥库：加密保存在本机，工具通过别名取用，agent 不接触密钥明文。 | <img src="https://img.shields.io/github/stars/webkubor/kyvault?style=flat&label=%20%E2%98%85&color=8b949e" alt="stars" height="14" /> · [crates.io](https://crates.io/crates/kyvault) |
 
 <details>
-<summary>更多开源项目（27）</summary>
+<summary>更多开源项目（25）</summary>
 
 | 项目 | 说明 |
 | :--- | :--- |
 | **[🔄 Vite Refresh Guard](https://github.com/webkubor/vite-plugin-refresh-guard)** | 解决网页部署更新后用户仍停留在旧版本的问题。静默刷新、提示后刷新或阻断等待，一行配置选择策略，核心逻辑兼容 Vue 与 React。 |
-| **[✳️ ui-craft](https://github.com/webkubor/ui-craft)** | 让 Agent 写出更好看的组件与页面：先定设计方向与 tokens，再截图评审真实页面并修。 |
 | **[🎨 Logo Brand Designer](https://github.com/webkubor/logo-brand-designer)** | 从理念、design token 到透明底 SVG 与真实截图，交付可复用、可验收的品牌标识。 |
 | **[🪦 deadcode-reaper-skill](https://github.com/webkubor/deadcode-reaper-skill)** | 让死代码与废弃 skill 真正入土为安，晒出减法战绩。 |
 | **[🩹 charmoji-sticker-skill](https://github.com/webkubor/charmoji-sticker-skill)** | 一张 IP 正面照 → 整套可提交的微信表情素材，全流程脚本化。 |
@@ -58,7 +57,6 @@
 | **[💬 chat-mood-gen](https://github.com/webkubor/chat-mood-gen)** | 仿微信与小红书的聊天氛围图生成器：对话 / 拉人 / 列表 / 朋友圈 / 小红书五模式。 |
 | **[🎨 museav-cli](https://github.com/museav-ai/museav-cli)** | MUSE AV 图像与视频生成 CLI：支持模板、素材上传及本地图像处理，供人和 Agent 从终端调用。 |
 | **[ai-sse-kit](https://github.com/webkubor/ai-sse-kit)** | 框架无关的 AI 流式对话工具包，带 React / Vue 绑定。 |
-| **[facet](https://github.com/webkubor/facet)** | 一份 Markdown 生成演讲页、PDF 与长图。 |
 | **[ai-orb](https://github.com/webkubor/ai-orb)** | 零依赖 SVG AI 助手状态球（含 Crystal 皮肤），表达在想 / 干活 / 等你回话等六态。 |
 | **[harnessweight](https://github.com/webkubor/harnessweight)** | 给网关后面的每个 Agent harness 称重：统计输入 token、缓存命中与工具定义体积。 |
 | **[fovea](https://github.com/webkubor/fovea)** | magpie 网关上下文中间件：保留近期窗口并按新话题裁剪旧历史。 |

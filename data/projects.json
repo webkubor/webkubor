@@ -23,7 +23,7 @@
       "asset": "bloom",
       "assetAlt": "Bloom 六个莫兰迪原色直接当文字时对比度只有 2.3 到 3.3:1；保持色相与彩度，只解亮度到 4.5:1。",
       "assetAltEn": "Six Bloom Morandi colors used directly as text only reach 2.3 to 3.3:1 contrast; keeping hue and chroma and solving only lightness brings each to 4.5:1.",
-      "projects": ["typora-Bloom-theme", "dsh-bloom-theme", "ui-craft"]
+      "projects": ["typora-Bloom-theme", "dsh-bloom-theme"]
     }
   ],
   "featured": {
@@ -94,13 +94,6 @@
         "caption": "预览图为 v0.26，最新已发版至 v0.30.0；点击观看演示",
         "captionEn": "Preview shows v0.26, latest release is v0.30.0; click to watch the demo"
       },
-      "badges": []
-    },
-    "ui-craft": {
-      "emoji": "✳️",
-      "name": "ui-craft",
-      "zh": "让 Agent 写出更好看的组件与页面：先定设计方向与 tokens，再截图评审真实页面并修。",
-      "en": "Helps agents build better-looking UI: set the design direction and tokens first, then review the real rendered page and fix it.",
       "badges": []
     },
     "scorecard": {
@@ -193,7 +186,6 @@
     "titleEn": "More tools",
     "projects": [
       { "repo": "ai-sse-kit", "zh": "框架无关的 AI 流式对话工具包，带 React / Vue 绑定。", "en": "A framework-agnostic toolkit for streaming AI chat, with React / Vue bindings." },
-      { "repo": "facet", "zh": "一份 Markdown 生成演讲页、PDF 与长图。", "en": "One Markdown file becomes slides, a PDF and a long image." },
       { "repo": "ai-orb", "zh": "零依赖 SVG AI 助手状态球（含 Crystal 皮肤），表达在想 / 干活 / 等你回话等六态。", "en": "A zero-dependency SVG orb (with Crystal skin) showing what an AI assistant is doing across six states." },
       { "repo": "harnessweight", "zh": "给网关后面的每个 Agent harness 称重：统计输入 token、缓存命中与工具定义体积。", "en": "Weigh every agent harness behind your magpie gateway: input tokens, cache hits and tool payload size." },
       { "repo": "fovea", "zh": "magpie 网关上下文中间件：保留近期窗口并按新话题裁剪旧历史。", "en": "Magpie gateway middleware that keeps the recent context window sharp and thins stale history." },

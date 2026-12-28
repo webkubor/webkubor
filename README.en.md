@@ -43,12 +43,11 @@
 | **[🔐 Kyvault](https://github.com/webkubor/kyvault)** | A local secret vault built for AI workflows: encrypted on your machine, tools fetch secrets by alias, and the agent never handles the plaintext. | <img src="https://img.shields.io/github/stars/webkubor/kyvault?style=flat&label=%20%E2%98%85&color=8b949e" alt="stars" height="14" /> · [crates.io](https://crates.io/crates/kyvault) |
 
 <details>
-<summary>More open-source projects（27）</summary>
+<summary>More open-source projects（25）</summary>
 
 | Repository | Description |
 | :--- | :--- |
 | **[🔄 Vite Refresh Guard](https://github.com/webkubor/vite-plugin-refresh-guard)** | Stops users from staying on a stale build after you deploy. Pick silent reload, prompted reload or a blocking wait in one line of config; the core works with Vue and React. |
-| **[✳️ ui-craft](https://github.com/webkubor/ui-craft)** | Helps agents build better-looking UI: set the design direction and tokens first, then review the real rendered page and fix it. |
 | **[🎨 Logo Brand Designer](https://github.com/webkubor/logo-brand-designer)** | Builds reusable, reviewable brand identities from concept and design tokens through transparent SVGs and real screenshots. |
 | **[🪦 deadcode-reaper-skill](https://github.com/webkubor/deadcode-reaper-skill)** | Retires dead code and stale skills for good, and shows off the subtraction. |
 | **[🩹 charmoji-sticker-skill](https://github.com/webkubor/charmoji-sticker-skill)** | One front-facing character portrait becomes a complete, submittable WeChat sticker set, fully scripted. |
@@ -58,7 +57,6 @@
 | **[💬 chat-mood-gen](https://github.com/webkubor/chat-mood-gen)** | A generator for WeChat- and Xiaohongshu-style chat mood screenshots: chat, group, feed, moments and post modes. |
 | **[🎨 museav-cli](https://github.com/museav-ai/museav-cli)** | MUSE AV CLI for image and video generation, reusable templates, asset uploads and local image tools. |
 | **[ai-sse-kit](https://github.com/webkubor/ai-sse-kit)** | A framework-agnostic toolkit for streaming AI chat, with React / Vue bindings. |
-| **[facet](https://github.com/webkubor/facet)** | One Markdown file becomes slides, a PDF and a long image. |
 | **[ai-orb](https://github.com/webkubor/ai-orb)** | A zero-dependency SVG orb (with Crystal skin) showing what an AI assistant is doing across six states. |
 | **[harnessweight](https://github.com/webkubor/harnessweight)** | Weigh every agent harness behind your magpie gateway: input tokens, cache hits and tool payload size. |
 | **[fovea](https://github.com/webkubor/fovea)** | Magpie gateway middleware that keeps the recent context window sharp and thins stale history. |
