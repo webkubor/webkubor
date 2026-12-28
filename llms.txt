@@ -13,7 +13,8 @@
 - kyvault —— 本地密码库桌面 App 与命令行工具，agent 凭别名取用密钥
 - vite-plugin-agent-eyes —— 给 agent 的自愈遥测层（读日志、定位、修复、验证）
 - vite-plugin-refresh-guard —— 部署后用户卡在旧版本的刷新守卫
-- harnessweight / fovea —— magpie 网关的 harness 称重与上下文裁剪中间件
+- harnessweight —— 对比 magpie 网关后面每个 agent harness 的缓存命中率、输入 token 与工具定义体积
+- fovea —— magpie 网关上下文裁剪中间件，按块裁剪旧工具输出，让 prompt cache 能持续命中
 - ai-sse-kit / im-notify-kit / ai-orb —— AI 流式接收 / 飞书企微通知 / AI 状态球组件
 - lite-browser —— 可自托管的 Agent 浏览器与本地邮箱（通过 MCP 使用，另有桌面预览版）
 - dev-skills —— 给 AI coding agent 的做产品 skill 合集：产品判断、UI 设计与还原、Git 协作与发版（已并入 ui-craft）
