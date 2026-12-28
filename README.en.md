@@ -24,11 +24,11 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Projects-30-4a525d?style=flat-square&labelColor=2a2427" alt="项目数" height="20" />
   <img src="https://img.shields.io/badge/Stars-779-b4536b?style=flat-square&labelColor=2a2427" alt="总 star" height="20" />
-  <img src="https://img.shields.io/badge/30d%20commits-10-4a525d?style=flat-square&labelColor=2a2427" alt="近 30 天提交" height="20" />
+  <img src="https://img.shields.io/badge/30d%20commits-11-4a525d?style=flat-square&labelColor=2a2427" alt="近 30 天提交" height="20" />
   <img src="https://img.shields.io/github/last-commit/webkubor/webkubor?style=flat-square&label=last%20commit&color=4a525d&labelColor=2a2427" alt="最近提交" height="20" />
 </p>
 <p align="center">
-  <sub>Recently updated：<a href="https://github.com/webkubor/dsh-bloom-theme">🎛️ Bloom for DSH</a> <code>12-28</code> · <a href="https://github.com/webkubor/deadcode-reaper-skill">🪦 deadcode-reaper-skill</a> <code>12-26</code></sub>
+  <sub>Recently updated：<a href="https://github.com/webkubor/dsh-bloom-theme">🎛️ Bloom for DSH</a> <code>12-28</code></sub>
 </p>
 
 ### Selected work

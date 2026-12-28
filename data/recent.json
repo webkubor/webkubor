@@ -2,7 +2,7 @@
   "totals": {
     "publicRepos": 30,
     "stars": 779,
-    "commits30d": 10,
+    "commits30d": 11,
     "lastCommit": "2026-12-28"
   },
   "recent": [
@@ -12,6 +12,13 @@
       "stars": 2,
       "pushedAt": "2026-12-28",
       "description": "个人 GitHub 主页：展示 AI agent 工具、设计系统、无障碍工程与创意工具项目。 / GitHub profile showcasing AI agent tooling, testable design systems, accessibility engineering, and creative tools."
+    },
+    {
+      "owner": "webkubor",
+      "name": "fovea",
+      "stars": 1,
+      "pushedAt": "2026-12-28",
+      "description": "magpie gateway middleware: keep the recent window sharp, thin old history — saccade drops old context on a new topic; evidence page included"
     },
     {
       "owner": "webkubor",
@@ -54,17 +61,11 @@
       "stars": 1,
       "pushedAt": "2026-12-26",
       "description": "Local-first CLI and web dashboard for Claude Code, Codex and other AI agents: find installed skills, check their health and track recorded usage."
-    },
-    {
-      "owner": "webkubor",
-      "name": "deadcode-reaper-skill",
-      "stars": 2,
-      "pushedAt": "2026-12-26",
-      "description": "扫出并清除「自称已废」的墓碑 skill、AI 幽灵碎片与死代码，统计释放的 Token 与磁盘。· An agent skill that reaps tombstoned skills, agent leftovers and dead code, reporting tokens reclaimed."
     }
   ],
   "stars": {
     "webkubor/webkubor": 2,
+    "webkubor/fovea": 1,
     "webkubor/llm-wire": 0,
     "webkubor/dsh-bloom-theme": 408,
     "webkubor/skillhub": 1,
@@ -87,7 +88,6 @@
     "webkubor/webkubor.github.io": 0,
     "webkubor/vite-plugin-refresh-guard": 2,
     "webkubor/chat-mood-gen": 3,
-    "webkubor/fovea": 1,
     "webkubor/claude-usage-statusline": 0,
     "webkubor/free-imgbed": 1,
     "webkubor/wallpaper-generator": 1,
