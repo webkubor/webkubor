@@ -10,15 +10,16 @@
 
 **AI agent 工具链**
 - scorecard —— 开源项目九维质检（仓库 / npm / 网页），出整改清单
-- kyvault —— 本地密钥库，agent 凭别名取用不碰明文
+- kyvault —— 本地密码库桌面 App 与命令行工具，agent 凭别名取用密钥
 - vite-plugin-agent-eyes —— 给 agent 的自愈遥测层（读日志、定位、修复、验证）
 - vite-plugin-refresh-guard —— 部署后用户卡在旧版本的刷新守卫
 - harnessweight / fovea —— magpie 网关的 harness 称重与上下文裁剪中间件
 - ai-sse-kit / im-notify-kit / ai-orb —— AI 流式接收 / 飞书企微通知 / AI 状态球组件
-- lite-browser —— AI Agent 浏览器自动化 CLI（CDP 操控、会话复用与人工接管）
+- lite-browser —— 可自托管的 Agent 浏览器与本地邮箱（通过 MCP 使用，另有桌面预览版）
+- dev-skills —— 给 AI coding agent 的做产品 skill 合集：产品判断、UI 设计与还原、Git 协作与发版（已并入 ui-craft）
 
 **终端与本地优先**
-- voxflow —— Apple Silicon 本地 TTS 与语音克隆工作台（音频不出本机）
+- voxflow（已归档）—— Apple Silicon 本地 TTS 与语音克隆工作台（音频不出本机）
 - museav-cli —— MUSE AV 图像与视频生成 CLI
 - mlx-vlm-kit —— Apple Silicon 本地视觉语言模型 CLI
 - path-guard —— PATH 诊断 CLI
@@ -28,7 +29,7 @@
 - writing-standard-skills —— 给 agent 装上的表达规范（去 AI 味、提单、发帖）
 - deadcode-reaper-skill —— 让死代码与废弃 skill 入土为安
 - charmoji-sticker-skill —— 一张正面照出一整套微信表情素材
-- reel-kit / chat-mood-gen / wallpaper-generator —— 短视频合成 / 聊天氛围图 / 壁纸编辑器
+- muse-tv / chat-mood-gen / wallpaper-generator —— 本地短剧与短视频工作台 / 聊天氛围图 / 壁纸编辑器
 
 **教程**
 - xiaobai-kanban —— 中文 AI 编程助手入门教程（supercli-site 组织）
@@ -39,4 +40,4 @@
 ## 主页
 https://github.com/webkubor —— 双语 profile，项目定位与现状以主页与各仓库 README 为准。
 主页由 data/projects.json 生成、CI 每日同步 GitHub 实时数据；内容问题请看仓库 README。
-部分项目已迁到组织名下：scorecard / supercli / xiaobai-kanban / awesome-coding-plan 在 supercli-site，reel-kit / museav-cli / dsh-museav-assets 在 museav-ai。
+部分项目已迁到组织名下：scorecard / supercli / xiaobai-kanban / awesome-coding-plan 在 supercli-site，muse-tv / museav-cli / dsh-museav-assets 在 museav-ai。
