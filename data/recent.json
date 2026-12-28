@@ -2,7 +2,7 @@
   "totals": {
     "publicRepos": 30,
     "stars": 779,
-    "commits30d": 11,
+    "commits30d": 12,
     "lastCommit": "2026-12-28"
   },
   "recent": [
@@ -12,6 +12,27 @@
       "stars": 2,
       "pushedAt": "2026-12-28",
       "description": "个人 GitHub 主页：展示 AI agent 工具、设计系统、无障碍工程与创意工具项目。 / GitHub profile showcasing AI agent tooling, testable design systems, accessibility engineering, and creative tools."
+    },
+    {
+      "owner": "supercli-site",
+      "name": "supercli",
+      "stars": 2,
+      "pushedAt": "2026-12-28",
+      "description": "CLI 工具目录与发现站：按用途搜索、厂商筛选和 GitHub Stars 快照排名，社区通过 PR 贡献。 / Community CLI directory with category search, vendor filters, and transparent GitHub star rankings."
+    },
+    {
+      "owner": "webkubor",
+      "name": "wicket",
+      "stars": 4,
+      "pushedAt": "2026-12-28",
+      "description": "免费开源的 Mac 邮箱，跨账号搜索、一键复制验证码，按范围授权 Claude Code 和 Codex 读信、起草回复。Open-source macOS email client with MCP access controls."
+    },
+    {
+      "owner": "supercli-site",
+      "name": "awesome-coding-plan",
+      "stars": 149,
+      "pushedAt": "2026-12-28",
+      "description": "TokenPlan：AI 编程套餐与 API 价格对比，涵盖云厂商 Coding / Token Plan、缓存与峰谷计费、模型性价比及官方购买入口。 / AI coding plans, API pricing and model value comparisons."
     },
     {
       "owner": "webkubor",
@@ -28,20 +49,6 @@
       "description": "Lossless-or-loud conversion between OpenAI Chat, OpenAI Responses and Anthropic Messages: parameter matrix, conformance fixtures, zero-dep TS reference + CLI that reports every parameter it drops"
     },
     {
-      "owner": "supercli-site",
-      "name": "supercli",
-      "stars": 2,
-      "pushedAt": "2026-12-28",
-      "description": "CLI 工具目录与发现站：按用途搜索、厂商筛选和 GitHub Stars 快照排名，社区通过 PR 贡献。 / Community CLI directory with category search, vendor filters, and transparent GitHub star rankings."
-    },
-    {
-      "owner": "supercli-site",
-      "name": "awesome-coding-plan",
-      "stars": 149,
-      "pushedAt": "2026-12-28",
-      "description": "TokenPlan：AI 编程套餐与 API 价格对比，涵盖云厂商 Coding / Token Plan、缓存与峰谷计费、模型性价比及官方购买入口。 / AI coding plans, API pricing and model value comparisons."
-    },
-    {
       "owner": "webkubor",
       "name": "dsh-bloom-theme",
       "stars": 408,
@@ -54,23 +61,16 @@
       "stars": 1,
       "pushedAt": "2026-12-28",
       "description": "DeepSeek Harness 素材浏览插件：按工作区查看 MUSE AV 素材与出图记录，复制素材直链。DSH asset browser for MUSE AV workspaces, image libraries and generation history."
-    },
-    {
-      "owner": "webkubor",
-      "name": "skillhub",
-      "stars": 1,
-      "pushedAt": "2026-12-26",
-      "description": "Local-first CLI and web dashboard for Claude Code, Codex and other AI agents: find installed skills, check their health and track recorded usage."
     }
   ],
   "stars": {
     "webkubor/webkubor": 2,
+    "webkubor/wicket": 4,
     "webkubor/fovea": 1,
     "webkubor/llm-wire": 0,
     "webkubor/dsh-bloom-theme": 408,
     "webkubor/skillhub": 1,
     "webkubor/deadcode-reaper-skill": 2,
-    "webkubor/wicket": 4,
     "webkubor/lite-browser": 1,
     "webkubor/kyvault": 4,
     "webkubor/writing-standard-skills": 75,
