@@ -43,7 +43,7 @@
 | **[🔐 Kyvault](https://github.com/webkubor/kyvault)** | A local password vault as a desktop app (macOS, Windows in beta) plus a CLI: passwords, clipboard history and private notes stay on your machine, and agents use secrets by alias. | <img src="https://img.shields.io/github/stars/webkubor/kyvault?style=flat&label=%20%E2%98%85&color=8b949e" alt="stars" height="14" /> · [crates.io](https://crates.io/crates/kyvault) |
 
 <details>
-<summary>More open-source projects（25）</summary>
+<summary>More open-source projects（27）</summary>
 
 | Repository | Description |
 | :--- | :--- |
@@ -56,6 +56,8 @@
 | **[💬 chat-mood-gen](https://github.com/webkubor/chat-mood-gen)** | A generator for WeChat- and Xiaohongshu-style chat mood screenshots: chat, group, feed, moments and post modes. |
 | **[🎨 museav-cli](https://github.com/museav-ai/museav-cli)** | MUSE AV CLI for image and video generation, reusable templates, asset uploads and local image tools. |
 | **[wicket](https://github.com/webkubor/wicket)** | A free, open-source Mac email client: search across accounts, copy login codes in one click, and give Claude Code or Codex scoped access to read mail and draft replies. |
+| **[skillhub](https://github.com/webkubor/skillhub)** | A local CLI and dashboard for agent skills: see what is installed across Claude Code, Codex and other agents, check skill health and track recorded usage. |
+| **[llm-wire](https://github.com/webkubor/llm-wire)** | Converts between OpenAI Chat, OpenAI Responses and Anthropic Messages, and reports every parameter it drops. |
 | **[ai-sse-kit](https://github.com/webkubor/ai-sse-kit)** | A framework-agnostic toolkit for streaming AI chat, with React / Vue bindings. |
 | **[ai-orb](https://github.com/webkubor/ai-orb)** | A zero-dependency SVG orb (with Crystal skin) showing what an AI assistant is doing across six states. |
 | **[harnessweight](https://github.com/webkubor/harnessweight)** | Weigh every agent harness behind your magpie gateway: input tokens, cache hits and tool payload size. |

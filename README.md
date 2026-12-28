@@ -43,7 +43,7 @@
 | **[🔐 Kyvault](https://github.com/webkubor/kyvault)** | 本地密码库桌面 App（macOS，Windows 测试版），另有命令行工具：密码、剪贴板历史和私密笔记都存在本机，agent 通过别名取用密钥。 | <img src="https://img.shields.io/github/stars/webkubor/kyvault?style=flat&label=%20%E2%98%85&color=8b949e" alt="stars" height="14" /> · [crates.io](https://crates.io/crates/kyvault) |
 
 <details>
-<summary>更多开源项目（25）</summary>
+<summary>更多开源项目（27）</summary>
 
 | 项目 | 说明 |
 | :--- | :--- |
@@ -56,6 +56,8 @@
 | **[💬 chat-mood-gen](https://github.com/webkubor/chat-mood-gen)** | 仿微信与小红书的聊天氛围图生成器：对话 / 拉人 / 列表 / 朋友圈 / 小红书五模式。 |
 | **[🎨 museav-cli](https://github.com/museav-ai/museav-cli)** | MUSE AV 图像与视频生成 CLI：支持模板、素材上传及本地图像处理，供人和 Agent 从终端调用。 |
 | **[wicket](https://github.com/webkubor/wicket)** | 免费开源的 Mac 邮箱：跨账号搜索、一键复制验证码，可按范围授权 Claude Code 和 Codex 读信、起草回复。 |
+| **[skillhub](https://github.com/webkubor/skillhub)** | 本地 Agent Skills 管理台：列出 Claude Code、Codex 等工具里装了哪些技能，检查格式问题并统计登记过的使用记录。 |
+| **[llm-wire](https://github.com/webkubor/llm-wire)** | OpenAI Chat、OpenAI Responses 与 Anthropic Messages 三种接口格式互转，丢掉的每个参数都会明确报告。 |
 | **[ai-sse-kit](https://github.com/webkubor/ai-sse-kit)** | 框架无关的 AI 流式对话工具包，带 React / Vue 绑定。 |
 | **[ai-orb](https://github.com/webkubor/ai-orb)** | 零依赖 SVG AI 助手状态球（含 Crystal 皮肤），表达在想 / 干活 / 等你回话等六态。 |
 | **[harnessweight](https://github.com/webkubor/harnessweight)** | 给网关后面的每个 Agent harness 称重：统计输入 token、缓存命中与工具定义体积。 |
