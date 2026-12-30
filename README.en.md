@@ -28,7 +28,7 @@
   <img src="https://img.shields.io/github/last-commit/webkubor/webkubor?style=flat-square&label=last%20commit&color=4a525d&labelColor=2a2427" alt="最近提交" height="20" />
 </p>
 <p align="center">
-  <sub>Recently updated：<a href="https://github.com/webkubor/logo-brand-designer">🎨 Logo Brand Designer</a> <code>12-30</code> · <a href="https://github.com/museav-ai/muse-tv">🎞️ muse·tv</a> <code>12-30</code> · <a href="https://github.com/webkubor/vite-plugin-agent-eyes">👀 Agent Eyes</a> <code>12-30</code></sub>
+  <sub>Recently updated：<a href="https://github.com/webkubor/wicket">✉️ Wicket</a> <code>12-30</code> · <a href="https://github.com/museav-ai/museav-cli">🎨 museav-cli</a> <code>12-30</code> · <a href="https://github.com/webkubor/logo-brand-designer">🎨 Logo Brand Designer</a> <code>12-30</code></sub>
 </p>
 
 ### Selected work

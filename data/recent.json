@@ -8,6 +8,34 @@
   "recent": [
     {
       "owner": "webkubor",
+      "name": "wicket",
+      "stars": 4,
+      "pushedAt": "2026-12-30",
+      "description": "免费开源的 Mac 邮箱，跨账号搜索、一键复制验证码，按范围授权 Claude Code 和 Codex 读信、起草回复。Open-source macOS email client with MCP access controls."
+    },
+    {
+      "owner": "museav-ai",
+      "name": "museav-cli",
+      "stars": 3,
+      "pushedAt": "2026-12-30",
+      "description": "MUSE AV 图像与视频生成 CLI：支持模板、素材上传及本地图像处理，供人和 Agent 从终端调用。MUSE AV CLI for image/video generation, reusable templates, asset uploads and local image tools."
+    },
+    {
+      "owner": "webkubor",
+      "name": "dev-skills",
+      "stars": 0,
+      "pushedAt": "2026-12-30",
+      "description": "不会写代码也能和异地团队用 AI 协作：说中文就能开分支、解冲突、提交合并、发版和线上急修，不用记 git 命令；AI 改完怎么提 PR、发版版本号怎么自动同步，也都在这里"
+    },
+    {
+      "owner": "webkubor",
+      "name": "skillhub",
+      "stars": 1,
+      "pushedAt": "2026-12-30",
+      "description": "Local-first CLI and web dashboard for Claude Code, Codex and other AI agents: find installed skills, check their health and track recorded usage."
+    },
+    {
+      "owner": "webkubor",
       "name": "webkubor",
       "stars": 2,
       "pushedAt": "2026-12-30",
@@ -33,37 +61,12 @@
       "stars": 68,
       "pushedAt": "2026-12-30",
       "description": "给 Codex、Claude Code 等 AI 助手的开源 Logo 设计技能。比较轮廓和配色，记录评审意见，交付透明底 SVG 与应用图标。"
-    },
-    {
-      "owner": "supercli-site",
-      "name": "awesome-coding-plan",
-      "stars": 149,
-      "pushedAt": "2026-12-30",
-      "description": "TokenPlan：AI 编程套餐与 API 价格对比，涵盖云厂商 Coding / Token Plan、缓存与峰谷计费、模型性价比及官方购买入口。 / AI coding plans, API pricing and model value comparisons."
-    },
-    {
-      "owner": "webkubor",
-      "name": "wallpaper-generator",
-      "stars": 1,
-      "pushedAt": "2026-12-30",
-      "description": "浏览器壁纸编辑器：为多设备制作壁纸，添加文字/图片水印、复用模板并导出 PNG，本地处理图片。 / Browser wallpaper editor with device presets, watermarks, reusable templates, and local PNG export."
-    },
-    {
-      "owner": "museav-ai",
-      "name": "muse-tv",
-      "stars": 8,
-      "pushedAt": "2026-12-30",
-      "description": "短视频合成 CLI 与库：素材、文案、配音和 HTML/CSS 模板生成 MP4。 / Short-video composition CLI and library with HTML/CSS templates, narration, and BGM."
-    },
-    {
-      "owner": "webkubor",
-      "name": "vite-plugin-agent-eyes",
-      "stars": 81,
-      "pushedAt": "2026-12-30",
-      "description": "Vite 运行时遥测插件：为 AI agent 提供结构化日志、错误快照、本地 Cookie 修复与提交前检查。 / Vite telemetry plugin for AI agents with structured logs, error snapshots, local cookie repair, and pre-commit checks."
     }
   ],
   "stars": {
+    "webkubor/wicket": 4,
+    "webkubor/dev-skills": 0,
+    "webkubor/skillhub": 1,
     "webkubor/webkubor": 2,
     "webkubor/free-imgbed": 1,
     "webkubor/logo-brand-designer": 68,
@@ -74,16 +77,13 @@
     "webkubor/chat-mood-gen": 3,
     "webkubor/mlx-vlm-kit": 1,
     "webkubor/kyvault": 4,
-    "webkubor/wicket": 4,
     "webkubor/dsh-bloom-theme": 419,
-    "webkubor/skillhub": 1,
     "webkubor/webkubor.github.io": 0,
     "webkubor/llm-wire": 0,
     "webkubor/deadcode-reaper-skill": 2,
     "webkubor/harnessweight": 1,
     "webkubor/dsh-llm-hub": 3,
     "webkubor/typora-Bloom-theme": 113,
-    "webkubor/dev-skills": 0,
     "webkubor/ai-sse-kit": 2,
     "webkubor/agent-kit": 0,
     "webkubor/app-ci": 0,
