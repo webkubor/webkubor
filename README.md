@@ -22,13 +22,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Projects-30-4a525d?style=flat-square&labelColor=2a2427" alt="项目数" height="20" />
-  <img src="https://img.shields.io/badge/Stars-784-b4536b?style=flat-square&labelColor=2a2427" alt="总 star" height="20" />
-  <img src="https://img.shields.io/badge/30d%20commits-11-4a525d?style=flat-square&labelColor=2a2427" alt="近 30 天提交" height="20" />
+  <img src="https://img.shields.io/badge/Projects-31-4a525d?style=flat-square&labelColor=2a2427" alt="项目数" height="20" />
+  <img src="https://img.shields.io/badge/Stars-795-b4536b?style=flat-square&labelColor=2a2427" alt="总 star" height="20" />
+  <img src="https://img.shields.io/badge/30d%20commits-10-4a525d?style=flat-square&labelColor=2a2427" alt="近 30 天提交" height="20" />
   <img src="https://img.shields.io/github/last-commit/webkubor/webkubor?style=flat-square&label=last%20commit&color=4a525d&labelColor=2a2427" alt="最近提交" height="20" />
 </p>
 <p align="center">
-  <sub>最近更新：<a href="https://github.com/webkubor/kyvault">🔐 Kyvault</a> <code>12-29</code> · <a href="https://github.com/museav-ai/muse-tv">🎞️ muse·tv</a> <code>12-29</code> · <a href="https://github.com/webkubor/dsh-bloom-theme">🎛️ Bloom for DSH</a> <code>12-29</code></sub>
+  <sub>最近更新：<a href="https://github.com/museav-ai/muse-tv">🎞️ muse·tv</a> <code>12-30</code> · <a href="https://github.com/webkubor/vite-plugin-agent-eyes">👀 Agent Eyes</a> <code>12-30</code></sub>
 </p>
 
 ### 代表作
@@ -43,7 +43,7 @@
 | **[🔐 Kyvault](https://github.com/webkubor/kyvault)** | 本地密码库桌面 App（macOS，Windows 测试版），另有命令行工具：密码、剪贴板历史和私密笔记都存在本机，agent 通过别名取用密钥。 | <img src="https://img.shields.io/github/stars/webkubor/kyvault?style=flat&label=%20%E2%98%85&color=8b949e" alt="stars" height="14" /> · [crates.io](https://crates.io/crates/kyvault) |
 
 <details>
-<summary>更多开源项目（27）</summary>
+<summary>更多开源项目（26）</summary>
 
 | 项目 | 说明 |
 | :--- | :--- |
@@ -70,7 +70,6 @@
 | **[supercli](https://github.com/supercli-site/supercli)** | CLI 工具目录与发现站，按用途与 Stars 快照排名。 |
 | **[wallpaper-generator](https://github.com/webkubor/wallpaper-generator)** | 浏览器壁纸编辑器：多设备预设、水印与导出 PNG。 |
 | **[xiaobai-kanban](https://github.com/supercli-site/xiaobai-kanban)** | 中文 AI 编程助手入门教程：认识 Agent、表达需求、安装 CLI 与学习 Git 工作流。 |
-| **[lite-browser](https://github.com/webkubor/lite-browser)** | 可自托管的 Agent 浏览器与本地邮箱：agent 通过 MCP 使用浏览器档案和邮箱，另有桌面预览版。 |
 | **[free-imgbed](https://github.com/webkubor/free-imgbed)** | 图床素材仓库：个人项目的图片经 GitHub raw 与 jsDelivr 分发。 |
 | **[dsh-museav-assets](https://github.com/museav-ai/dsh-museav-assets)** | DSH 素材浏览插件：按工作区查看出图记录与素材直链。 |
 | **[claude-usage-statusline](https://github.com/webkubor/claude-usage-statusline)** | Claude Code 状态栏：会话花费与额度预警。 |
