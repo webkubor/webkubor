@@ -22,13 +22,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Projects-30-4a525d?style=flat-square&labelColor=2a2427" alt="项目数" height="20" />
-  <img src="https://img.shields.io/badge/Stars-784-b4536b?style=flat-square&labelColor=2a2427" alt="总 star" height="20" />
-  <img src="https://img.shields.io/badge/30d%20commits-11-4a525d?style=flat-square&labelColor=2a2427" alt="近 30 天提交" height="20" />
+  <img src="https://img.shields.io/badge/Projects-31-4a525d?style=flat-square&labelColor=2a2427" alt="项目数" height="20" />
+  <img src="https://img.shields.io/badge/Stars-795-b4536b?style=flat-square&labelColor=2a2427" alt="总 star" height="20" />
+  <img src="https://img.shields.io/badge/30d%20commits-10-4a525d?style=flat-square&labelColor=2a2427" alt="近 30 天提交" height="20" />
   <img src="https://img.shields.io/github/last-commit/webkubor/webkubor?style=flat-square&label=last%20commit&color=4a525d&labelColor=2a2427" alt="最近提交" height="20" />
 </p>
 <p align="center">
-  <sub>Recently updated：<a href="https://github.com/webkubor/kyvault">🔐 Kyvault</a> <code>12-29</code> · <a href="https://github.com/museav-ai/muse-tv">🎞️ muse·tv</a> <code>12-29</code> · <a href="https://github.com/webkubor/dsh-bloom-theme">🎛️ Bloom for DSH</a> <code>12-29</code></sub>
+  <sub>Recently updated：<a href="https://github.com/museav-ai/muse-tv">🎞️ muse·tv</a> <code>12-30</code> · <a href="https://github.com/webkubor/vite-plugin-agent-eyes">👀 Agent Eyes</a> <code>12-30</code></sub>
 </p>
 
 ### Selected work
@@ -43,7 +43,7 @@
 | **[🔐 Kyvault](https://github.com/webkubor/kyvault)** | A local password vault as a desktop app (macOS, Windows in beta) plus a CLI: passwords, clipboard history and private notes stay on your machine, and agents use secrets by alias. | <img src="https://img.shields.io/github/stars/webkubor/kyvault?style=flat&label=%20%E2%98%85&color=8b949e" alt="stars" height="14" /> · [crates.io](https://crates.io/crates/kyvault) |
 
 <details>
-<summary>More open-source projects（27）</summary>
+<summary>More open-source projects（26）</summary>
 
 | Repository | Description |
 | :--- | :--- |
@@ -70,7 +70,6 @@
 | **[supercli](https://github.com/supercli-site/supercli)** | A CLI directory and discovery site ranked by purpose and a Stars snapshot. |
 | **[wallpaper-generator](https://github.com/webkubor/wallpaper-generator)** | A browser wallpaper editor: device presets, watermarks and PNG export. |
 | **[xiaobai-kanban](https://github.com/supercli-site/xiaobai-kanban)** | Chinese beginner guide to coding agents, CLI setup, and Git workflows. |
-| **[lite-browser](https://github.com/webkubor/lite-browser)** | A self-hosted agent browser and local mailbox: agents use browser profiles and mail over MCP, with a desktop preview. |
 | **[free-imgbed](https://github.com/webkubor/free-imgbed)** | Image assets for personal projects, served over GitHub raw and jsDelivr. |
 | **[dsh-museav-assets](https://github.com/museav-ai/dsh-museav-assets)** | A DSH plugin that browses generated assets and image libraries by workspace. |
 | **[claude-usage-statusline](https://github.com/webkubor/claude-usage-statusline)** | A Claude Code status line: session cost and quota warnings. |
