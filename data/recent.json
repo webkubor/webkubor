@@ -1,50 +1,50 @@
 {
   "totals": {
     "publicRepos": 27,
-    "stars": 803,
+    "stars": 811,
     "commits30d": 12,
-    "lastCommit": "2026-12-30"
+    "lastCommit": "2026-12-31"
   },
   "recent": [
     {
       "owner": "webkubor",
       "name": "dsh-bloom-theme",
-      "stars": 423,
-      "pushedAt": "2026-12-31",
+      "stars": 424,
+      "pushedAt": "2027-01-01",
       "description": "DSH 主题插件：Bloom 莫兰迪中国风配色，OKLCH 调色、明暗双主题、顶栏一键切换，实测达 WCAG AA。 / A DSH theme plugin: Morandi Chinese-style palettes, OKLCH, light/dark, WCAG AA."
     },
     {
       "owner": "supercli-site",
       "name": "awesome-coding-plan",
       "stars": 149,
-      "pushedAt": "2026-12-31",
+      "pushedAt": "2027-01-01",
       "description": "TokenPlan：AI 编程套餐与 API 价格对比，涵盖云厂商 Coding / Token Plan、缓存与峰谷计费、模型性价比及官方购买入口。 / AI coding plans, API pricing and model value comparisons."
     },
     {
       "owner": "supercli-site",
       "name": "xiaobai-kanban",
       "stars": 587,
-      "pushedAt": "2026-12-31",
+      "pushedAt": "2027-01-01",
       "description": "中文 AI 编程助手入门教程：认识 Agent、表达需求、安装 CLI 与学习 Git 工作流。 / Chinese beginner guide to coding agents, CLI setup, and Git workflows."
     },
     {
-      "owner": "webkubor",
-      "name": "typora-Bloom-theme",
-      "stars": 113,
-      "pushedAt": "2026-12-31",
-      "description": "Typora Markdown 主题集：24 套明暗主题，面向长文写作与阅读，采用 OKLCH 配色。 / Typora Markdown themes for long-form writing and reading, with 24 light/dark variants and OKLCH palettes."
+      "owner": "museav-ai",
+      "name": "muse-tv",
+      "stars": 8,
+      "pushedAt": "2027-01-01",
+      "description": "短视频合成 CLI 与库：素材、文案、配音和 HTML/CSS 模板生成 MP4。 / Short-video composition CLI and library with HTML/CSS templates, narration, and BGM."
     },
     {
       "owner": "museav-ai",
       "name": "museav-cli",
       "stars": 3,
-      "pushedAt": "2026-12-31",
+      "pushedAt": "2027-01-01",
       "description": "MUSE AV 图像与视频生成 CLI：支持模板、素材上传及本地图像处理，供人和 Agent 从终端调用。MUSE AV CLI for image/video generation, reusable templates, asset uploads and local image tools."
     },
     {
       "owner": "webkubor",
       "name": "wicket",
-      "stars": 9,
+      "stars": 14,
       "pushedAt": "2026-12-31",
       "description": "免费开源的 Mac 邮箱，跨账号搜索、一键复制验证码，按范围授权 Claude Code 和 Codex 读信、起草回复。Open-source macOS email client with MCP access controls."
     },
@@ -52,28 +52,28 @@
       "owner": "webkubor",
       "name": "webkubor",
       "stars": 2,
-      "pushedAt": "2026-12-30",
+      "pushedAt": "2026-12-31",
       "description": "个人 GitHub 主页：展示 AI agent 工具、设计系统、无障碍工程与创意工具项目。 / GitHub profile showcasing AI agent tooling, testable design systems, accessibility engineering, and creative tools."
     },
     {
       "owner": "webkubor",
-      "name": "dev-skills",
-      "stars": 0,
-      "pushedAt": "2026-12-30",
-      "description": "不会写代码也能和异地团队用 AI 协作：说中文就能开分支、解冲突、提交合并、发版和线上急修，不用记 git 命令；AI 改完怎么提 PR、发版版本号怎么自动同步，也都在这里"
+      "name": "typora-Bloom-theme",
+      "stars": 113,
+      "pushedAt": "2026-12-31",
+      "description": "Typora Markdown 主题集：24 套明暗主题，面向长文写作与阅读，采用 OKLCH 配色。 / Typora Markdown themes for long-form writing and reading, with 24 light/dark variants and OKLCH palettes."
     }
   ],
   "stars": {
-    "webkubor/dsh-bloom-theme": 423,
-    "webkubor/typora-Bloom-theme": 113,
-    "webkubor/wicket": 9,
+    "webkubor/dsh-bloom-theme": 424,
+    "webkubor/wicket": 14,
     "webkubor/webkubor": 2,
+    "webkubor/typora-Bloom-theme": 113,
     "webkubor/dev-skills": 0,
     "webkubor/skillhub": 1,
     "webkubor/free-imgbed": 1,
     "webkubor/logo-brand-designer": 68,
     "webkubor/wallpaper-generator": 1,
-    "webkubor/vite-plugin-agent-eyes": 83,
+    "webkubor/vite-plugin-agent-eyes": 85,
     "webkubor/ai-orb": 2,
     "webkubor/writing-standard-skills": 75,
     "webkubor/chat-mood-gen": 3,
