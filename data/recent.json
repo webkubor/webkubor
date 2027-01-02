@@ -1,31 +1,24 @@
 {
   "totals": {
     "publicRepos": 27,
-    "stars": 811,
+    "stars": 819,
     "commits30d": 12,
-    "lastCommit": "2026-12-31"
+    "lastCommit": "2027-01-01"
   },
   "recent": [
     {
       "owner": "webkubor",
       "name": "dsh-bloom-theme",
-      "stars": 424,
-      "pushedAt": "2027-01-01",
+      "stars": 427,
+      "pushedAt": "2027-01-02",
       "description": "DSH 主题插件：Bloom 莫兰迪中国风配色，OKLCH 调色、明暗双主题、顶栏一键切换，实测达 WCAG AA。 / A DSH theme plugin: Morandi Chinese-style palettes, OKLCH, light/dark, WCAG AA."
     },
     {
       "owner": "supercli-site",
       "name": "awesome-coding-plan",
       "stars": 149,
-      "pushedAt": "2027-01-01",
+      "pushedAt": "2027-01-02",
       "description": "TokenPlan：AI 编程套餐与 API 价格对比，涵盖云厂商 Coding / Token Plan、缓存与峰谷计费、模型性价比及官方购买入口。 / AI coding plans, API pricing and model value comparisons."
-    },
-    {
-      "owner": "supercli-site",
-      "name": "xiaobai-kanban",
-      "stars": 587,
-      "pushedAt": "2027-01-01",
-      "description": "中文 AI 编程助手入门教程：认识 Agent、表达需求、安装 CLI 与学习 Git 工作流。 / Chinese beginner guide to coding agents, CLI setup, and Git workflows."
     },
     {
       "owner": "museav-ai",
@@ -33,6 +26,20 @@
       "stars": 8,
       "pushedAt": "2027-01-01",
       "description": "短视频合成 CLI 与库：素材、文案、配音和 HTML/CSS 模板生成 MP4。 / Short-video composition CLI and library with HTML/CSS templates, narration, and BGM."
+    },
+    {
+      "owner": "webkubor",
+      "name": "webkubor",
+      "stars": 2,
+      "pushedAt": "2027-01-01",
+      "description": "个人 GitHub 主页：展示 AI agent 工具、设计系统、无障碍工程与创意工具项目。 / GitHub profile showcasing AI agent tooling, testable design systems, accessibility engineering, and creative tools."
+    },
+    {
+      "owner": "supercli-site",
+      "name": "xiaobai-kanban",
+      "stars": 587,
+      "pushedAt": "2027-01-01",
+      "description": "中文 AI 编程助手入门教程：认识 Agent、表达需求、安装 CLI 与学习 Git 工作流。 / Chinese beginner guide to coding agents, CLI setup, and Git workflows."
     },
     {
       "owner": "museav-ai",
@@ -44,16 +51,9 @@
     {
       "owner": "webkubor",
       "name": "wicket",
-      "stars": 14,
+      "stars": 17,
       "pushedAt": "2026-12-31",
       "description": "免费开源的 Mac 邮箱，跨账号搜索、一键复制验证码，按范围授权 Claude Code 和 Codex 读信、起草回复。Open-source macOS email client with MCP access controls."
-    },
-    {
-      "owner": "webkubor",
-      "name": "webkubor",
-      "stars": 2,
-      "pushedAt": "2026-12-31",
-      "description": "个人 GitHub 主页：展示 AI agent 工具、设计系统、无障碍工程与创意工具项目。 / GitHub profile showcasing AI agent tooling, testable design systems, accessibility engineering, and creative tools."
     },
     {
       "owner": "webkubor",
@@ -64,16 +64,16 @@
     }
   ],
   "stars": {
-    "webkubor/dsh-bloom-theme": 424,
-    "webkubor/wicket": 14,
+    "webkubor/dsh-bloom-theme": 427,
     "webkubor/webkubor": 2,
+    "webkubor/wicket": 17,
     "webkubor/typora-Bloom-theme": 113,
     "webkubor/dev-skills": 0,
     "webkubor/skillhub": 1,
     "webkubor/free-imgbed": 1,
     "webkubor/logo-brand-designer": 68,
     "webkubor/wallpaper-generator": 1,
-    "webkubor/vite-plugin-agent-eyes": 85,
+    "webkubor/vite-plugin-agent-eyes": 87,
     "webkubor/ai-orb": 2,
     "webkubor/writing-standard-skills": 75,
     "webkubor/chat-mood-gen": 3,
